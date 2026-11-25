@@ -1,0 +1,52 @@
+[
+  {
+    "model": "stage4-b256",
+    "gpu": "RTX 3090",
+    "originals_per_contrastive_batch": 256,
+    "views_per_backward": 384,
+    "epochs": 4,
+    "optimizer_updates": 140,
+    "peak_allocated_gib": 2.337686061859131,
+    "peak_reserved_gib": 3.3046875
+  },
+  {
+    "model": "stage4-b1024",
+    "gpu": "RTX 3090",
+    "originals_per_contrastive_batch": 1024,
+    "views_per_backward": 384,
+    "epochs": 4,
+    "optimizer_updates": 36,
+    "peak_allocated_gib": 2.4083127975463867,
+    "peak_reserved_gib": 3.3046875
+  },
+  {
+    "model": "all-layers-b1024",
+    "gpu": "RTX 3090",
+    "originals_per_contrastive_batch": 1024,
+    "views_per_backward": 256,
+    "epochs": 4,
+    "optimizer_updates": 36,
+    "peak_allocated_gib": 11.396715641021729,
+    "peak_reserved_gib": 12.482421875
+  },
+  {
+    "model": "all-layers-b4096",
+    "gpu": "RTX 3090",
+    "originals_per_contrastive_batch": 4096,
+    "views_per_backward": 256,
+    "epochs": 4,
+    "optimizer_updates": 12,
+    "peak_allocated_gib": 11.443271160125732,
+    "peak_reserved_gib": 12.541015625
+  },
+  {
+    "model": "all-layers-b4096-optimized",
+    "gpu": "RTX A6000",
+    "originals_per_contrastive_batch": 4096,
+    "views_per_backward": 512,
+    "epochs": 12,
+    "optimizer_updates": 36,
+    "peak_allocated_gib": 22.345296382904053,
+    "peak_reserved_gib": 24.732421875
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "sources": {
+    "0040": {
+      "path": "/mnt/e/download/safebooru_full/0040.tar",
+      "expected_bytes": 7359467520
+    },
+    "0041": {
+      "path": "/mnt/e/download/safebooru_full/0041.tar",
+      "expected_bytes": 7426816000
+    }
+  },
+  "pretrained": "../checkpoints/sscd_disc_mixup.classy.pt",
+  "review": "results/reviewed-hard-negatives.csv",
+  "output": "run-backbone",
+  "device": "cuda",
+  "workers": 6,
+  "checkpoints": {
+    "all-layers-b1024": "../checkpoints/all-layers-b1024.classy.pt",
+    "all-layers-b4096-optimized": "../checkpoints/all-layers-b4096-optimized.classy.pt",
+    "all-layers-b4096-linear-projection-optimized": "../checkpoints/all-layers-b4096-linear-projection-optimized.classy.pt"
+  }
+}

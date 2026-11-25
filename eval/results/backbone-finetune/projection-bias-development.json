@@ -1,0 +1,53 @@
+{
+  "selected": null,
+  "training_originals": 8980,
+  "development": {
+    "all-layers-b1024": {
+      "before": {
+        "uAP": 0.9956673383712769,
+        "top1": 0.9956597089767456,
+        "gap_p10": 0.30296584963798523,
+        "gap_median": 0.3992314636707306,
+        "random_cosine": 0.013541282154619694,
+        "effective_dimension": 375.0877685546875
+      },
+      "after": {
+        "uAP": 0.9952693581581116,
+        "top1": 0.9951533675193787,
+        "gap_p10": 0.3048996925354004,
+        "gap_median": 0.4028612971305847,
+        "random_cosine": 4.48311839136295e-05,
+        "effective_dimension": 375.1109313964844
+      }
+    },
+    "all-layers-b4096-optimized": {
+      "before": {
+        "uAP": 0.9958591461181641,
+        "top1": 0.9958767294883728,
+        "gap_p10": 0.3072045147418976,
+        "gap_median": 0.40224558115005493,
+        "random_cosine": 0.013132091611623764,
+        "effective_dimension": 374.87860107421875
+      },
+      "after": {
+        "uAP": 0.9954512715339661,
+        "top1": 0.9953703880310059,
+        "gap_p10": 0.30968180298805237,
+        "gap_median": 0.4056044816970825,
+        "random_cosine": 4.6953860874054953e-05,
+        "effective_dimension": 374.9020690917969
+      }
+    },
+    "linear_projection_optimized": {
+      "before": {
+        "uAP": 0.9954338073730469,
+        "top1": 0.9954426884651184,
+        "gap_p10": 0.300446093082428,
+        "gap_median": 0.4015999734401703,
+        "random_cosine": 2.8359436328173615e-05,
+        "effective_dimension": 376.2634582519531
+      }
+    }
+  },
+  "selected_against_linear_projection_optimized": "all-layers-b4096-optimized"
+}

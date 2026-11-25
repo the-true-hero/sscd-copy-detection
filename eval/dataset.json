@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "0040": {
+      "path": "/mnt/e/download/safebooru_full/0040.tar",
+      "expected_bytes": 7359467520
+    },
+    "0041": {
+      "path": "/mnt/e/download/safebooru_full/0041.tar",
+      "expected_bytes": 7426816000
+    }
+  },
+  "pretrained": "../checkpoints/sscd_disc_mixup.classy.pt",
+  "review": "results/reviewed-hard-negatives.csv",
+  "output": "run",
+  "device": "cuda",
+  "workers": 6
+}

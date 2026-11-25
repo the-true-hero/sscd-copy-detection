@@ -12,6 +12,10 @@ image copy detection.
   <img width="80%" alt="SSCD diagram" src=".github/sscd.jpg">
 </div>
 
+> Fork from [facebookresearch/sscd](https://github.com/facebookresearch/sscd-copy-detection)
+> 
+> 在预训练模型的基础上，针对我们所需的目标分布，以 [deepghs/safebooru_full](https://huggingface.co/datasets/deepghs/safebooru_full) 作为训练集，进行了微调。微调后的权重位于 [fine-tune/checkpoints](fine-tune/checkpoints) 目录下，见 [fine-tune/checkpoints/README.md](fine-tune/checkpoints/README.md)。用于微调的代码在 [fine-tune](fine-tune) 目录下。
+
 ## About this codebase
 
 This implementation is built on [Pytorch Lightning](https://pytorchlightning.ai/),
